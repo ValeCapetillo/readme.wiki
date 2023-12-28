@@ -15,7 +15,7 @@
   <li>👩‍💻 Tengo 33 años.</li>
   <li>✈️ Me encanta viajar. </li>
   <li>💻Actualmente ayudo a colegios a transformarse digitalmente. </li>
-  <li> Intereses: Liderar equipo innovadores </li>
+  <li> Intereses: Liderar equipos innovadores </li>
 </ul>
 
 <h2>
